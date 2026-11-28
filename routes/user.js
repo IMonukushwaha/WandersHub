@@ -6,7 +6,6 @@ const passport = require('passport');
 const { SaveredirectUrl } = require('../middleware.js');
 const UsersContollers = require('../controllers/users.js');
 
-
 router.route('/signup')
 // signup form route
 .get(UsersContollers.RenderSingupForm)
